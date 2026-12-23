@@ -1,0 +1,17 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+plotly
+bokeh
+pyarrow
+dask[dataframe]
+modin[ray]
+tables
+sqlalchemy
+openpyxl
+psutil
+Cython
+duckdb
+setuptools
